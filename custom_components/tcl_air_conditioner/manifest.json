@@ -1,12 +1,13 @@
 {
   "domain": "tcl_air_conditioner",
   "name": "TCL Air Conditioner",
-  "version": "0.1.0",
-  "documentation": "https://github.com/local/tcl_air_conditioner",
-  "issue_tracker": "https://github.com/local/tcl_air_conditioner/issues",
-  "codeowners": ["@local"],
+  "categories": ["climate.heat_pumps_air_conditioning"],
+  "codeowners": ["@JOHLC"],
   "config_flow": true,
-  "iot_class": "local_polling",
+  "documentation": "https://github.com/JOHLC/HA-TCL-Air-Conditioner#readme",
   "integration_type": "device",
-  "requirements": ["tinytuya==1.17.2"]
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/JOHLC/HA-TCL-Air-Conditioner/issues",
+  "requirements": ["tinytuya==1.17.2"],
+  "version": "0.1.1"
 }
